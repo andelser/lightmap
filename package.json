@@ -15,7 +15,7 @@
     "node": ">=22"
   },
   "devDependencies": {
-    "firebase-tools": "15.37.0"
+    "firebase-tools": "16.0.1"
   },
   "overrides": {
     "@google-cloud/pubsub@5": {
